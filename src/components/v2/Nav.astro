@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import { AMP_URL } from '../../lib/home-defaults';
 interface Props { home?: boolean; wordmark?: string; ctaLabel?: string }
 const { home = false, wordmark = 'Transbara', ctaLabel = 'Contact as Speaker' } = Astro.props;
 const p = home ? '' : '/';
@@ -12,6 +13,7 @@ const links = [
   { label: 'Perjalanan', href: `${p}#perjalanan`, spy: 'perjalanan' },
   { label: 'Kontak', href: home ? '#kontak' : '/kontak', spy: 'kontak', current: path.startsWith('/kontak') },
   { label: 'Artikel', href: '/artikel', current: path.startsWith('/artikel') },
+  { label: 'AI-Muslimpreneur', href: AMP_URL },
 ];
 ---
 <header class="nav">

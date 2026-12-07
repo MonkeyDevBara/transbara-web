@@ -257,6 +257,8 @@ textarea.input { min-height: 140px; resize: vertical; }
 }
 .proj__name { font-size: 18px; font-weight: 700; line-height: 1.25; }
 .proj__sum { color: var(--muted); font-size: 14px; line-height: 1.6; flex: 1; }
+.proj__price { font-size: 18px; font-weight: 700; color: var(--accent-soft); }
+.proj--square .proj__poster { aspect-ratio: 1; }
 .dev-note { margin-top: 18px; padding: 10px 14px; border: 1px dashed var(--accent); color: var(--accent-soft); font-size: 12.5px; }
 
 // ======================================================

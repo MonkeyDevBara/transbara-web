@@ -159,7 +159,12 @@ export const FILTERS = [
   { key: 'web', label: 'Web Platform' },
   { key: 'ebook', label: 'E-Book' },
   { key: 'project', label: 'Proyek Lainnya' },
+  { key: 'prompt', label: 'Prompt Pack' },
 ];
+
+// AI-Muslimpreneur: aplikasi terpisah (repo ai-muslimpreneur) di domain yang sama. Produknya ada di tabel amp_products.
+export const AMP_URL = 'https://transbara.my.id/ai-muslimpreneur';
+export const LYNK_STORE_URL = 'https://lynk.id/transbara';
 
 export const PURPOSES = [
   { value: 'undangan_berbicara', label: 'Undangan berbicara' },
@@ -178,4 +183,11 @@ export const PREVIEW_PROJECTS = [
 export const PREVIEW_EBOOKS = [
   { id: 'preview-ebook-1', title: 'Panduan Sekolah Digital', summary: 'Langkah awal digitalisasi administrasi sekolah (data contoh pratinjau).', tag: 'E-Book · PDF', cover_url: '/v2/img/preview/ebook-1.svg', url: 'https://sidigs.com' },
   { id: 'preview-ebook-2', title: 'Kepemimpinan Muslimpreneur', summary: 'Catatan membangun usaha dengan nilai dan makna (data contoh pratinjau).', tag: 'E-Book · PDF', cover_url: '/v2/img/preview/ebook-2.svg', url: '' },
+];
+
+// Pratinjau lokal saja (mode dev, tabel amp_products tidak terjangkau). Di produksi data selalu dari admin AI-Muslimpreneur.
+export const PREVIEW_PROMPT_PACKS = [
+  { slug: 'bundle-semua', title: 'Bundle Semua Prompt Pack', description: 'Delapan Prompt Pack dalam satu paket (data contoh pratinjau).', kind: 'bundle' as const, price_idr: 99000, lynk_url: 'https://lynk.id/transbara/nqe526pwjkqp/checkout', cover_url: 'https://nvolthbffvgeyzdpqecu.supabase.co/storage/v1/object/public/media/ai-muslimpreneur/covers/bundle-semua-v2.webp' },
+  { slug: 'prompt-pack-1', title: 'Prompt Pack Deploy ke Server Gratisan', description: 'Meng-online-kan website buatan AI di server gratis (data contoh pratinjau).', kind: 'pack' as const, price_idr: 25000, lynk_url: 'https://lynk.id/transbara/ml0deje3w45l/checkout', cover_url: 'https://nvolthbffvgeyzdpqecu.supabase.co/storage/v1/object/public/media/ai-muslimpreneur/covers/prompt-pack-1-v2.webp' },
+  { slug: 'prompt-pack-2', title: 'Prompt Pack Web Personal Portofolio', description: 'Membuat website portofolio dengan AI, tanpa coding (data contoh pratinjau).', kind: 'pack' as const, price_idr: 25000, lynk_url: 'https://lynk.id/transbara/rw7xe030nxgm/checkout', cover_url: 'https://nvolthbffvgeyzdpqecu.supabase.co/storage/v1/object/public/media/ai-muslimpreneur/covers/prompt-pack-2-v2.webp' },
 ];

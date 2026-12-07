@@ -116,6 +116,13 @@ export async function getEbooks(): Promise<Ebook[]> {
   return data ?? [];
 }
 
+// Produk AI-Muslimpreneur; bundle tampil paling depan, sama seperti di halaman tokonya.
+export async function getPromptPacks() {
+  const { data, error } = await supabase.from('amp_products').select('slug, title, description, kind, price_idr, lynk_url, cover_url').eq('is_active', true).order('sort');
+  if (error) throw toError(error);
+  return (data ?? []).sort((a, b) => Number(b.kind === 'bundle') - Number(a.kind === 'bundle'));
+}
+
 export async function getTopics(): Promise<Topic[]> {
   const { data, error } = await supabase.from('speaking_topics').select('*').order('sort_order');
   if (error) throw toError(error);

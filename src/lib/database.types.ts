@@ -89,6 +89,17 @@ export type Database = {
           is_featured?: boolean; is_published?: boolean; sort_order?: number; created_at?: string; updated_at?: string;
         }
       >;
+      // Milik repo ai-muslimpreneur (project Supabase yang sama); di sini hanya dibaca.
+      amp_products: Table<
+        {
+          id: string; slug: string; title: string; description: string; cover_url: string | null; kind: 'pack' | 'bundle';
+          lynk_url: string | null; price_idr: number | null; sort: number; is_active: boolean;
+        },
+        {
+          id?: string; slug: string; title: string; description?: string; cover_url?: string | null; kind?: 'pack' | 'bundle';
+          lynk_url?: string | null; price_idr?: number | null; sort?: number; is_active?: boolean;
+        }
+      >;
       ebooks: Table<
         {
           id: string; title: string; slug: string; summary: string | null; tag: string | null; cover_url: string | null;
